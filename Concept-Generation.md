@@ -1,4 +1,4 @@
-LIST OF FUNCTIONS
+**LIST OF FUNCTIONS**
 <HTML><HEAD></HEAD><BODY><!--StartFragment -->
 <hr />
 
@@ -24,6 +24,8 @@ Pause/Resume function | To work manually through a rotation knob when the power 
 Needle channel cleaning access | Rust resistance
 <hr />
 
+**FUNCTION TREE**
+![Screenshot 2025-03-25 220756](https://github.com/user-attachments/assets/1dd1934b-9f60-4c17-8ef1-d6c0738089e5)
 
 
 <!--EndFragment --></BODY></HTML>
