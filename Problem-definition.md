@@ -23,3 +23,33 @@ Column | Questions | Answers | Objective | Function | Constraint
 
 
 <!--EndFragment --></BODY></HTML>
+
+Here’s the structured version of your problem definition based on your request:
+
+---
+
+### **IDENTIFYING CLIENT'S OBJECTIVES**  
+**PROBLEM DEFINITION VERSION 1.1**  
+
+The objective of this project is to develop a semi-automatic knitting machine, designed to enhance knitting creativity and adaptability. The machine should be lightweight for easy handling and capable of adjustable knitting speeds based on user input. It must accommodate various thread materials and thicknesses while supporting multicolor knitting for unique and personalized designs. The focus is on creating a user-friendly machine with features tailored to meet diverse user needs effectively.  
+
+---
+
+### **IDENTIFY CONSTRAINTS**  
+**PROBLEM DEFINITION VERSION 1.2**  
+
+The objective of this project is to develop a semi-automatic knitting machine, designed to enhance knitting creativity and adaptability. The machine should be lightweight for easy handling and capable of adjustable knitting speeds based on user input. It must accommodate various thread materials and thicknesses while supporting multicolor knitting for unique and personalized designs.  
+
+The machine must be compact (dimensions: 2x2x2 feet) and portable, promoting ease of transport and storage. Additionally, the operational costs must remain between Rs 8 and Rs 40 per meter of fabric produced. While emphasizing user personalization, the machine will also prioritize environmental sustainability, utilizing eco-friendly materials for its construction.  
+
+---
+
+### **ESTABLISH FUNCTIONS**  
+**PROBLEM DEFINITION VERSION 1.3**  
+
+The objective of this project is to develop a semi-automatic knitting machine, designed to enhance knitting creativity and adaptability. The machine should be lightweight for easy handling and capable of adjustable knitting speeds based on user input. It must accommodate various thread materials and thicknesses while supporting multicolor knitting for unique and personalized designs.  
+
+The machine's design must incorporate advanced features such as a gauge system to adjust both fine and coarse knitting for different fabric types. It must allow users to produce varied fiber thicknesses while ensuring compatibility with multiple knitting styles, including circular, flat-bed, and seamless options.  
+
+To streamline functionality, the machine should integrate user-friendly automation features like digital controllers, sensors, and automatic yarn feeders. However, it will not include automatic broken thread fixing or thread spool end notifiers, requiring user supervision for these aspects. The estimated timeline for completing this project is **3-4 months**, with a focus on delivering a practical, adaptable knitting solution for diverse user requirements.
+
