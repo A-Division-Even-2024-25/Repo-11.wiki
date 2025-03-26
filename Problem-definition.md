@@ -1,1 +1,28 @@
-To develop a versatile semi-automatic knitting machine, key features must include compatibility with various thread materials and thicknesses, as well as the capability for multicolor knitting. The machine should allow adjustable knitting speeds based on user input and be lightweight for easy handling.Personalization options, such as selecting preferred colors and producing a range of fiber thicknesses, are essential. Additionally, the machine will be constructed from lightweight materials and will accommodate different knitting styles, including circular, flat-bed, and seamless machines. The goal is to create an adaptable, user-friendly knitting machine that meets diverse user needs and enhances overall knitting creativity.                                                                       The goal of this project is to design a lightweight, semi-automatic knitting machine that is compatible with a wide range of thread materials and thicknesses. It will support multi-color knitting, allow for adjustable speeds based on user input, and accommodate any type of fiber. Users can choose their preferred knitting colors, and the machine will be constructed from lightweight materials for easy handling. It will include options for circular, flat-bed, and seamless knitting. Operating costs will range from Rs 8 to Rs 40 per meter of fabric, with dimensions of 2 feet by 2 feet by 2 feet for compactness. The development timeline is estimated at 3 to 4 months, aiming to meet diverse needs in the textile industry.                                                                                The goal of this project is to design a versatile, lightweight, semi-automatic knitting machine that can efficiently handle a wide variety of fibers and thread materials, allowing for custom color choices and supporting multicolor knitting. The machine must be compatible with any thread thickness and should operate without producing any wastage during the knitting process. Its size is constrained to 2x2x2 feet, promoting portability, while being constructed from lightweight materials to enhance ease of transport. Additionally, the operational cost should remain between Rs 8 and Rs 40 per meter of fabric produced, with a timeline of 3-4 months established for developing the final product. Functional requirements include the ability to adjust knitting speed, the production of varied fiber thicknesses, and a gauge system that accommodates both fine and coarse fabrics for different garment types. To streamline user experience, the knitting machine should also incorporate automation features such as digital controllers, sensors, and automatic yarn feeders, ultimately creating a practical solution that meets diverse user needs in the knitting industry.
+# **Need Statement : THREADFORGE**
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+  | Questions | Answers | Objective | Function | Constraint
+-- | -- | -- | -- | -- | --
+1 | What kind of thread(material and thickness)should it be compatible with? | Can be compatible with every thread | YES |   |  
+2 | How much does the machine cost to operate? | 8 to Rs 40 Rs per meter of fabric produced | - | - | YES
+3 | Does the Knitting machine produce wastage during its process? | No wastage produced during knitting process | - | YES | -
+4 | Does the machine support multicolour kintting? | Yes | YES | - | -
+5 | What is the maximum knitting speed of the machine | Depends on user input , rpm can be varied | YES | - | -
+6 | What types of fibers are compatible with the machine? | Any fiber or threads | YES | - |  
+7 | How often does the machine require maintenance? | The machine may require Daily cleaning, lubrication, periodic servicing | - | - |  
+8 | Do you need a manual, semi-automatic, or fully automatic knitting machine? | Semi automatic machine | YES | - | -
+9 | What should the weight of the  machine be? | Light weight | YES | - | -
+10 | The machine should be of what size? | 2X2X2  feet | - | - | YES
+11 | Should the machine be portable or fixed in one location? | Portable machine | - | YES | -
+12 | Can the user's preferred color be chosen for knitting? | Yes | YES | - | -
+13 | Can the machine produce different ranges of fiber thickness? | Yes | YES | - | -
+14 | How does the machine's gauge affect the final product in terms of finger gauges and Coarser gauges? | Finer gauges(higher needle count) produce tighter and finer fabrics suitable for lightweight,delicate garments. Coarser gauges(lower needle count) produce thicker fabrics often used for sweaters and heavier textiles | - | YES | -
+15 | What material will be used in building the product? | Light weight materials | YES | - | -
+16 | What automation features will be present in the product? | Digital controllers, sensors, automatic yarn feeders | - | YES | -
+17 | What can be the possible timeline to build the final product? | 3-4 months | - | - | YES
+18 | What are the types of knitting machines that can be built? | circular knitting machines, flat-bed knitting machines, and seamless knitting machines. | YES | - | -
+
+<!--EndFragment-->
+</body>
+</html>
