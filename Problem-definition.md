@@ -1,4 +1,3 @@
-
 Column | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | What kind of thread (material and thickness) should it be compatible with? | Can be compatible with every thread | YES |   |  
