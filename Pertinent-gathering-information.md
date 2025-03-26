@@ -1,5 +1,4 @@
 **The 3D-printed knitting machine stands as a remarkable example of modern engineering, with its carefully designed components collaborating seamlessly to enable efficient and versatile knitting.**
-**Certainly! Here's the revised version with new subtitles:**
 
 ### 1. **Safety Shields**
 - **Purpose:** Ensures the user's safety by shielding the needles during operation.
