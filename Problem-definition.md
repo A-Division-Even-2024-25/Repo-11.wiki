@@ -1,4 +1,3 @@
-<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Here’s the updated version formatted as a markdown table suitable for display on GitHub:</p>
 
 Column | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
@@ -22,5 +21,5 @@ Column | Questions | Answers | Objective | Function | Constraint
 18 | What are the types of knitting machines that can be built? | Circular knitting machines, flat-bed knitting machines, and seamless knitting machines | YES | - | -
 
 
-<p>This format should display properly in GitHub and is easy to read. Let me know if you'd like additional modifications!</p>
+
 <!--EndFragment --></BODY></HTML>
