@@ -35,5 +35,3 @@
 ### 9. **Smart Knitting Electronics**
 - **Automation:** High-tech models are equipped with stepper motors and Arduino controllers.
 - **Functionality:** Enables automated knitting, ensuring precision and reducing manual labor.
-
-Let me know if you'd like further adjustments or refinements!
