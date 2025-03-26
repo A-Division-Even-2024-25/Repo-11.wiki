@@ -1,5 +1,5 @@
 LIST OF FUNCTIONS
-<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>Here is the table in GitHub-compatible markdown format:</p>
+<HTML><HEAD></HEAD><BODY><!--StartFragment -->
 <hr />
 
 Functions from User Perspective | Functions from Designer Perspective
@@ -22,10 +22,8 @@ Pause/Resume function | To work manually through a rotation knob when the power 
   | Hooks in the feed such that the threads can be added under them while automatic rotation
   | Dust protection covers
 Needle channel cleaning access | Rust resistance
-
-
 <hr />
-<p>This table is well-structured and suitable for display in GitHub. Let me know if you'd like additional edits or refinements!</p>
+
 
 
 <!--EndFragment --></BODY></HTML>
