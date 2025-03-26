@@ -1,4 +1,4 @@
-**### LIST OF FUNCTIONS ###**
+## **LIST OF FUNCTIONS**
 <HTML><HEAD></HEAD><BODY><!--StartFragment -->
 <hr />
 
@@ -29,6 +29,9 @@ Needle channel cleaning access | Rust resistance
 
 ### **MORPHOLOGICAL CHART**
 ![image](https://github.com/user-attachments/assets/487037c8-f3b1-4413-80e5-8e05fc34d6c0)
+
+### **GENERATED CONCEPTS**
+![image](https://github.com/user-attachments/assets/d2d5e9af-d94c-4c54-b829-ea7c5028e271)
 
 
 <!--EndFragment --></BODY></HTML>
