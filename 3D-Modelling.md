@@ -9,8 +9,10 @@ Main Driven Gear 1
 Pulley Support
 ![image](https://github.com/user-attachments/assets/958ba4a8-b56e-4ea7-882b-d9f504511922)
 
+
 Pulley Support
 ![image](https://github.com/user-attachments/assets/c2fee33b-4f28-4a72-bea4-d3e6ffbd7883)
+
 
 Name
 ![image](https://github.com/user-attachments/assets/03c19077-b446-4761-a997-96d480e14303)
