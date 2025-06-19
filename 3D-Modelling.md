@@ -1,7 +1,3 @@
-Body Part
-
-![image](https://github.com/user-attachments/assets/c8beaa78-7a1c-4195-bfac-74cd01ed039f)
-
 
 Main Driven Gear 1
 
